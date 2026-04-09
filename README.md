@@ -1,4 +1,4 @@
-# StockFlow — Bynry Backend Engineering Intern Case Study
+# StockFlow: Bynry Case Study
 
 > **Candidate submission for the Backend Engineering Intern role at Bynry Inc.**
 > All three parts are answered below with code, reasoning, and documented assumptions.
