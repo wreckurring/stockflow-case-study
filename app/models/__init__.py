@@ -31,6 +31,65 @@ class Company(db.Model):
         return f"<Company {self.name}>"
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 class Warehouse(db.Model):
     """
     Physical or logical storage location belonging to a company.
